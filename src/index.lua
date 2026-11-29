@@ -1,0 +1,2 @@
+-- loop-patch — minimal Lua helper module
+-- Author: @weber-core6
